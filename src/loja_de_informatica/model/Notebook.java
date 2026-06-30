@@ -21,6 +21,6 @@ public class Notebook extends Produto{
 	@Override
 	public void visualizar(){
 		super.visualizar();
-		System.out.printf("Nome do Processador: %s/n", this.processador);
+		System.out.printf("Nome do Processador: %s%n", this.processador);
 	}
 }

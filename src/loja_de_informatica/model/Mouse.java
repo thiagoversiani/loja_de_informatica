@@ -26,6 +26,6 @@ public class Mouse extends Produto{
 	@Override
 	public void visualizar(){
 		super.visualizar();
-		System.out.printf("Tecnologia do Mouse: %s/n", this.tecnologia);
+		System.out.printf("Tecnologia do Mouse: %s%n", this.tecnologia);
 	}
 }

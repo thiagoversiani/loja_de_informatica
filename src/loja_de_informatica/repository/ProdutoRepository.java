@@ -7,7 +7,7 @@ public interface ProdutoRepository {
 	// CRUD
 		public void listarTodas();
 		public void cadastrar(Produto produto);
-		public void procurarPorNumero(int id);
+		public void procurarPorId(int id);
 		public void atualizar(Produto produto);
 		public void deletar(int id);
 }
